@@ -16,7 +16,7 @@ Read the following documents:
 
 1. Read the **Pedagogical Contract** in
 
-   - [English](https://github.com/becodeorg/BeCode/blob/master/educationalcontract.md)
+   - <a href="https://github.com/becodeorg/BeCode/blob/master/educationalcontract.md" target="_blank">English</a>
    - [French](https://github.com/becodeorg/BeCode/blob/master/contratpedagogique.md)
 
 2. If you need a refresher, here is the presentation about [the rules](https://docs.google.com/presentation/d/1EC4yH95XNA1-nVaOrFkxQ2Z2nTZxGs_gd-NPq6Rngk4/edit?usp=sharing)
