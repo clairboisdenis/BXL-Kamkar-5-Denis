@@ -28,7 +28,6 @@ explore the _resources section_ due to the importance of the tool.
 
 === Optional
 
-* complete this https://www.codeschool.com/learn/git[course]
 * read this article on https://githowto.com/resolving_conflicts[Git conflict]
 
 === Resources
