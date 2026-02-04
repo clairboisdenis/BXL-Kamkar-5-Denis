@@ -15,7 +15,7 @@ We have enrolled you in two specific training tracks on the Cisco Networking Aca
 ### 🛡️ Course 1: Getting Started with Cisco Packet Tracer
 This course covers the interface and the logic of our simulation environment.
 * **Status:** [REQUIRED]
-* **Link:** [Access Course 1 here](https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US&deliveryType=INSTRUCTOR_LED)
+* **Link:** [Access Course 1 here]([https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US&deliveryType=INSTRUCTOR_LED](https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US&instance_id=40e5ad7e-eb98-45c7-8ad2-7cd35e88a8fc))
 * **Focus:** Logic of the workspace and "Realtime" vs. "Simulation" modes.
 
 ### 🛡️ Course 2: Exploring Networking with Cisco Packet Tracer
