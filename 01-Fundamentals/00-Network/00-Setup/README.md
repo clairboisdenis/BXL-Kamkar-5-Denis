@@ -21,7 +21,7 @@ This course covers the interface and the logic of our simulation environment.
 ### 🛡️ Course 2: Exploring Networking with Cisco Packet Tracer
 This course introduces the actual hardware that powers BeCode Corp.
 * **Status:** [REQUIRED]
-* **Link:** [Access Course 2 here](https://www.netacad.com/courses/exploring-networking-cisco-packet-tracer?courseLang=en-US&deliveryType=INSTRUCTOR_LED)
+* **Link:** [Access Course 2 here]([https://www.netacad.com/courses/exploring-networking-cisco-packet-tracer?courseLang=en-US&deliveryType=INSTRUCTOR_LED](https://www.netacad.com/courses/exploring-networking-cisco-packet-tracer?courseLang=en-US&instance_id=a81bd693-d2db-407c-8523-bd9d146da4d7))
 * **Focus:** Basic device configuration and observing PDU (Protocol Data Unit) movement.
 
 ---
