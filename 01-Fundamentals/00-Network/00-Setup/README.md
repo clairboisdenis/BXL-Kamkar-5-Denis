@@ -15,13 +15,13 @@ We have enrolled you in two specific training tracks on the Cisco Networking Aca
 ### 🛡️ Course 1: Getting Started with Cisco Packet Tracer
 This course covers the interface and the logic of our simulation environment.
 * **Status:** [REQUIRED]
-* **Link:** [Access Course 1 here]([https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US&deliveryType=INSTRUCTOR_LED](https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US&instance_id=40e5ad7e-eb98-45c7-8ad2-7cd35e88a8fc))
+* **Link:** https://www.netacad.com/courses/getting-started-cisco-packet-tracer?courseLang=en-US&instance_id=40e5ad7e-eb98-45c7-8ad2-7cd35e88a8fc
 * **Focus:** Logic of the workspace and "Realtime" vs. "Simulation" modes.
 
 ### 🛡️ Course 2: Exploring Networking with Cisco Packet Tracer
 This course introduces the actual hardware that powers BeCode Corp.
 * **Status:** [REQUIRED]
-* **Link:** [Access Course 2 here]([https://www.netacad.com/courses/exploring-networking-cisco-packet-tracer?courseLang=en-US&deliveryType=INSTRUCTOR_LED](https://www.netacad.com/courses/exploring-networking-cisco-packet-tracer?courseLang=en-US&instance_id=a81bd693-d2db-407c-8523-bd9d146da4d7))
+* **Link:** https://www.netacad.com/courses/exploring-networking-cisco-packet-tracer?courseLang=en-US&instance_id=a81bd693-d2db-407c-8523-bd9d146da4d7
 * **Focus:** Basic device configuration and observing PDU (Protocol Data Unit) movement.
 
 ---
