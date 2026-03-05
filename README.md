@@ -60,7 +60,7 @@ There are 2 vacation blocks during the training:
 | Dates            | What are we doing? |
 | ---------------- | ------------------ |
 | 06/04 -  10/04   | Planned vacation   |
-| 29/06 -  03/07   | Planned vacation   |
+| 06/07 -  10/07   | Planned vacation   |
 
 
 
