@@ -55,9 +55,8 @@ Both VMs must be on the **same isolated network** so they can reach each other b
 
 **On VirtualBox:**
 1. Select your scanner VM → **Settings → Network**
-2. Set **Adapter 1** to: `Internal Network`
-3. Give the network a name, e.g. `lab-net`
-4. Repeat the exact same steps for your target VM — use the **same network name** `lab-net`
+2. Set **Adapter 1** to: `Bridged Mode`
+3. Repeat the exact same steps for your target VM — use the **same network name** `lab-net`
 
 **On UTM (Apple Silicon / ARM):**
 1. Select your scanner VM → **Edit** → **Network**
