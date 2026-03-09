@@ -60,9 +60,8 @@ Both VMs must be on the **same isolated network** so they can reach each other b
 
 **On UTM (Apple Silicon / ARM):**
 1. Select your scanner VM → **Edit** → **Network**
-2. Set the network mode to: `Host Only`
+2. Set the network mode to: `Bridged Mode`
 3. Repeat the same for your target VM
-4. Both VMs will share a private host-only network and can reach each other
 
 > Host-only in UTM creates a private network between your VMs and your Mac. They cannot reach the internet through this adapter, which is what we want.
 > Don't take this for truth, every environment is different, if it doesn't work you will have to do some research.
