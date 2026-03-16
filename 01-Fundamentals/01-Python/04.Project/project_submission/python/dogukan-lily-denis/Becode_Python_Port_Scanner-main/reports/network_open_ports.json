@@ -1,0 +1,37 @@
+{
+    "target_network": "192.168.129.0/24",
+    "hosts": {
+        "192.168.129.26": {
+            "21": {
+                "status": "OPEN",
+                "service": "FTP"
+            },
+            "22": {
+                "status": "OPEN",
+                "service": "SSH"
+            },
+            "23": {
+                "status": "OPEN",
+                "service": "Telnet"
+            },
+            "25": {
+                "status": "OPEN",
+                "service": "SMTP"
+            },
+            "53": {
+                "status": "OPEN",
+                "service": "DNS"
+            },
+            "80": {
+                "status": "OPEN",
+                "service": "HTTP"
+            }
+        },
+        "192.168.129.24": {
+            "80": {
+                "status": "OPEN",
+                "service": "HTTP"
+            }
+        }
+    }
+}

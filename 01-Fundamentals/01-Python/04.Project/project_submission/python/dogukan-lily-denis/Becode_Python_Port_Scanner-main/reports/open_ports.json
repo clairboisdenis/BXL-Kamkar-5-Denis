@@ -1,0 +1,9 @@
+{
+    "target_ip": "192.168.129.24",
+    "open_ports": {
+        "80": {
+            "status": "OPEN",
+            "service": "HTTP"
+        }
+    }
+}
